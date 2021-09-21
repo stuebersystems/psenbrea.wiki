@@ -6,7 +6,8 @@ Exportiert Daten aus ENBREA in eine externe Fachanwendung.
 Start-EnbreaExport
     -Target <ImportTarget>
     -ConfigFile <String>
-    [-StopAfterEcfExport <Switch>]
+    [-SkipEcfExport <Switch>] 
+    [-SkipEcfImport <Switch>]
 ```
 
 ## Beschreibung
@@ -34,7 +35,7 @@ Start-EnbreaExport -Target davinci -ConfigFile c:\enbrea\config.json
 Exportiert ENBREA-Daten ins ECF-Format, importiert diese Dateien aber *NICHT* nach MAGELLAN. Alle benötigten Konfigurationsdaten befinden sich in der Datei `config.json`.
 
 ```
-Start-EnbreaExport -Target magellan -ConfigFile c:\enbrea\config.json -StopAfterEcfExport
+Start-EnbreaExport -Target magellan -ConfigFile c:\enbrea\config.json -SkipEcfImport 
 ```
 
 ### Beispiel 3
@@ -62,3 +63,11 @@ Start-EnbreaExport davinci c:\enbrea\config.json
 + ``-StopAfterEcfExport``
 	
     Ist dieser Schalter gesetzt, bricht das Cmdlet nach dem Erzeugen der ECF-Dateien ab. Sehr praktisch, wenn man nur die ECF-Dateien haben möchte, aber keinen Import in die jeweilige Fachanwendung durchführen will.
+
++ ``-SkipEcfExport``
+	
+    Ist dieser optionale Schalter gesetzt, werden keine ECF-Dateien erzeugt. Sehr praktisch, wenn man nur den Import Import in die jeweilige Fachanwendung durchführen will, aber keine neuen ECF-Dateien erzeugen möchte.
+
++ ``-SkipEcfImport``
+	
+    Ist dieser optionale Schalter gesetzt, bricht das Cmdlet nach dem Erzeugen der ECF-Dateien ab. Sehr praktisch, wenn man nur die ECF-Dateien haben möchte, aber keinen Import in die jeweilige Fachanwendung durchführen will.
