@@ -5,6 +5,7 @@ Installiert ein oder mehrere ECF-Tools.
 ```
 Install-EcfTools
     -Tools <EcfTool[]>
+    [-Version <string>]
 ```
 
 ## Beschreibung
@@ -65,6 +66,14 @@ Die Kurzform von Beispiel 1
 ```
 Install-EcfTools magellan
 ```
+
+### Beispiel 4
+
+Installiert das ECF Tool for MAGELLAN in der Version 0.0.2.
+
+```
+Install-EcfTools -Tools magellan -Version 0.0.2
+```
 	
 ## Parameter
 
@@ -79,3 +88,7 @@ Install-EcfTools magellan
 	+ `schildnrw`
 	+ `bbsplanung`
 	+ `excel`
+
++ ``-Version``
+	
+    Optionaler Parameter, der eine bestimmte Version vorgibt.
