@@ -5,6 +5,7 @@ Aktualisiert ein oder mehrere bereits installierte ECF-Tools.
 ```
 Update-EcfTools
     [-Tools <EcfTool[]>]
+    [-Version <string>]
 ```
 
 ## Beschreibung
@@ -44,7 +45,15 @@ Die Kurzform von Beispiel 2.
 ```
 Update-EcfTools magellan
 ```
-		
+
+### Beispiel 5
+
+Aktualisiert das ECF Tool for MAGELLAN auf die Version 0.0.2.
+
+```
+Update-EcfTools -Tools magellan -Version 0.0.2
+```
+
 ## Parameter
 
 + ``-Tools``
@@ -58,3 +67,7 @@ Update-EcfTools magellan
 	+ `schildnrw`
 	+ `bbsplanung`
 	+ `excel`
+
++ ``-Version``
+	
+    Optionaler Parameter, der eine bestimmte Version vorgibt.
